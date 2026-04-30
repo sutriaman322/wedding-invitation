@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Undangan Pernikahan - Jundi & Dinda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen">
+      <div class="splash-content">
+        <div class="splash-flower">
+          <i class="fas fa-heart"></i>
+        </div>
+        <p class="splash-label">The Wedding of</p>
+        <h1 class="splash-names">Jundi & Dinda</h1>
+        <p class="splash-date">Sabtu, 15 Februari 2025</p>
+        <button id="open-invitation" class="btn-open">
+          <i class="fas fa-envelope-open-text"></i>
+          Buka Undangan
+        </button>
+      </div>
+    </div>
+
+    <!-- Music Player -->
+    <div class="music-player" id="music-player">
+      <button id="music-toggle" class="music-btn">
+        <i class="fas fa-music"></i>
+      </button>
+    </div>
+    <audio id="bg-music" loop>
+      <source
+        src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+      <!-- Hero Section -->
+      <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+          <p class="hero-label">Undangan Pernikahan</p>
+          <h1 class="hero-names">
+            <span class="name">Jundi</span>
+            <span class="ampersand">&</span>
+            <span class="name">Dinda</span>
+          </h1>
+          <div class="hero-divider">
+            <span></span>
+            <i class="fas fa-heart"></i>
+            <span></span>
+          </div>
+          <p class="hero-date">Sabtu, 15 Februari 2025</p>
+          <div class="countdown" id="countdown">
+            <div class="countdown-item">
+              <span class="number" id="days">00</span>
+              <span class="label">Hari</span>
+            </div>
+            <div class="countdown-item">
+              <span class="number" id="hours">00</span>
+              <span class="label">Jam</span>
+            </div>
+            <div class="countdown-item">
+              <span class="number" id="minutes">00</span>
+              <span class="label">Menit</span>
+            </div>
+            <div class="countdown-item">
+              <span class="number" id="seconds">00</span>
+              <span class="label">Detik</span>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <span>Scroll</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </section>
+
+      <!-- Couple Section -->
+      <section class="couple" id="couple">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <p class="section-label">Mempelai</p>
+            <h2 class="section-title">Calon Pengantin</h2>
+          </div>
+          <div class="couple-grid">
+            <div class="couple-card" data-aos="fade-right" data-aos-delay="200">
+              <div class="couple-image">
+                <img
+                  src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop&crop=face"
+                  alt="Raka"
+                />
+              </div>
+              <h3 class="couple-name">Jundi Immadulhaq</h3>
+              <p class="couple-parents">Putra dari</p>
+              <p class="couple-parents-name">
+                Bapak Sutriaman<br />& Ibu Iis Entang Suryatin
+              </p>
+              <div class="couple-social">
+                <a href="#" class="social-link"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+            <div class="couple-and" data-aos="zoom-in" data-aos-delay="400">
+              <span>&</span>
+            </div>
+            <div class="couple-card" data-aos="fade-left" data-aos-delay="200">
+              <div class="couple-image">
+                <img
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop&crop=face"
+                  alt="Dinda"
+                />
+              </div>
+              <h3 class="couple-name">Dinda Lestari</h3>
+              <p class="couple-parents">Putri dari</p>
+              <p class="couple-parents-name">
+                Bapak Budi Santoso<br />& Ibu Rina Marlina
+              </p>
+              <div class="couple-social">
+                <a href="#" class="social-link"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Love Story Section -->
+      <section class="story" id="story">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <p class="section-label">Perjalanan Cinta</p>
+            <h2 class="section-title">Love Story</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2019</span>
+                <h3>Pertama Bertemu</h3>
+                <p>
+                  Kami pertama kali bertemu di sebuah acara kampus. Awalnya
+                  hanya sekadar kenalan, siapa sangka takdir membawa kami lebih
+                  jauh.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2020</span>
+                <h3>Mulai Dekat</h3>
+                <p>
+                  Pandemi justru membuat kami semakin dekat. Obrolan panjang
+                  lewat chat dan video call membuat kami saling memahami.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2022</span>
+                <h3>Jadian</h3>
+                <p>
+                  Setelah lama berteman, akhirnya kami memutuskan untuk menjalin
+                  hubungan yang lebih serius.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2024</span>
+                <h3>Lamaran</h3>
+                <p>
+                  Raka melamar Dinda di tempat pertama kali kami bertemu. Momen
+                  yang tak akan pernah kami lupakan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Event Details Section -->
+      <section class="event" id="event">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <p class="section-label">Detail Acara</p>
+            <h2 class="section-title">Waktu & Tempat</h2>
+          </div>
+          <div class="event-grid">
+            <div class="event-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="event-icon">
+                <i class="fas fa-mosque"></i>
+              </div>
+              <h3>Akad Nikah</h3>
+              <div class="event-detail">
+                <p><i class="far fa-calendar"></i> Sabtu, 15 Februari 2025</p>
+                <p><i class="far fa-clock"></i> 08:00 - 10:00 WIB</p>
+                <p><i class="fas fa-map-marker-alt"></i> Masjid Al-Hikmah</p>
+                <p class="event-address">Jl. Mawar No. 123, Jakarta Selatan</p>
+              </div>
+              <div class="event-countdown" id="countdown-akad">
+                <div class="ec-item">
+                  <span id="akad-days">00</span>
+                  <small>Hari</small>
+                </div>
+                <div class="ec-item">
+                  <span id="akad-hours">00</span>
+                  <small>Jam</small>
+                </div>
+                <div class="ec-item">
+                  <span id="akad-minutes">00</span>
+                  <small>Menit</small>
+                </div>
+              </div>
+            </div>
+            <div class="event-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="event-icon">
+                <i class="fas fa-glass-cheers"></i>
+              </div>
+              <h3>Resepsi</h3>
+              <div class="event-detail">
+                <p><i class="far fa-calendar"></i> Sabtu, 15 Februari 2025</p>
+                <p><i class="far fa-clock"></i> 11:00 - 14:00 WIB</p>
+                <p><i class="fas fa-map-marker-alt"></i> Gedung Serba Guna</p>
+                <p class="event-address">Jl. Melati No. 456, Jakarta Selatan</p>
+              </div>
+              <div class="event-countdown" id="countdown-resepsi">
+                <div class="ec-item">
+                  <span id="resepsi-days">00</span>
+                  <small>Hari</small>
+                </div>
+                <div class="ec-item">
+                  <span id="resepsi-hours">00</span>
+                  <small>Jam</small>
+                </div>
+                <div class="ec-item">
+                  <span id="resepsi-minutes">00</span>
+                  <small>Menit</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="map-container" data-aos="fade-up" data-aos-delay="300">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.8195613507824!3d-6.194741395493371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5390917b759%3A0x6b45e67356080477!2sMonas!5e0!3m2!1sen!2sid!4v1620000000000!5m2!1sen!2sid"
+              width="100%"
+              height="400"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+            >
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section class="gallery" id="gallery">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <p class="section-label">Momen Bahagia</p>
+            <h2 class="section-title">Galeri Foto</h2>
+          </div>
+          <div class="gallery-grid">
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+              <img
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=400&fit=crop"
+                alt="Pre-wedding 1"
+                onclick="openLightbox(this)"
+              />
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+              <img
+                src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&h=400&fit=crop"
+                alt="Pre-wedding 2"
+                onclick="openLightbox(this)"
+              />
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+              <img
+                src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&h=400&fit=crop"
+                alt="Pre-wedding 3"
+                onclick="openLightbox(this)"
+              />
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+              <img
+                src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&h=400&fit=crop"
+                alt="Pre-wedding 4"
+                onclick="openLightbox(this)"
+              />
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+              <img
+                src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=600&h=400&fit=crop"
+                alt="Pre-wedding 5"
+                onclick="openLightbox(this)"
+              />
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+              <img
+                src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=600&h=400&fit=crop"
+                alt="Pre-wedding 6"
+                onclick="openLightbox(this)"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lightbox -->
+      <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Gallery" />
+      </div>
+
+      <!-- RSVP Section -->
+      <section class="rsvp" id="rsvp">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <p class="section-label">Konfirmasi Kehadiran</p>
+            <h2 class="section-title">RSVP</h2>
+          </div>
+          <div class="rsvp-card" data-aos="fade-up" data-aos-delay="200">
+            <p class="rsvp-desc">
+              Mohon konfirmasi kehadiran Anda melalui form di bawah ini:
+            </p>
+            <form
+              action="https://formspree.io/f/YOUR_FORM_ID"
+              method="POST"
+              class="rsvp-form"
+            >
+              <div class="form-group">
+                <label for="name">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder="Masukkan nama Anda"
+                />
+              </div>
+              <div class="form-group">
+                <label for="attendance">Kehadiran</label>
+                <select id="attendance" name="attendance" required>
+                  <option value="">Pilih kehadiran</option>
+                  <option value="hadir">Ya, saya akan hadir</option>
+                  <option value="tidak-hadir">
+                    Maaf, saya tidak bisa hadir
+                  </option>
+                  <option value="belum-tahu">Belum tahu pasti</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="guests">Jumlah Tamu</label>
+                <select id="guests" name="guests">
+                  <option value="1">1 orang</option>
+                  <option value="2">2 orang</option>
+                  <option value="3">3 orang</option>
+                  <option value="4">4 orang</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Ucapan / Doa</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tulis ucapan atau doa untuk mempelai..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-submit">
+                <i class="fas fa-paper-plane"></i>
+                Kirim Konfirmasi
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Digital Gift Section -->
+      <section class="gift" id="gift">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <p class="section-label">Amplop Digital</p>
+            <h2 class="section-title">Kado Pernikahan</h2>
+          </div>
+          <div class="gift-desc" data-aos="fade-up" data-aos-delay="100">
+            <p>
+              Doa restu Anda merupakan karunia yang sangat berarti bagi kami.
+              Namun jika Anda ingin memberikan tanda kasih, Anda dapat
+              menggunakan fitur di bawah ini:
+            </p>
+          </div>
+          <div class="gift-grid">
+            <div class="gift-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="gift-bank">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Bank_Mandiri_logo_2016.svg/2560px-Bank_Mandiri_logo_2016.svg.png"
+                  alt="Bank Mandiri"
+                  class="bank-logo"
+                />
+              </div>
+              <div class="gift-info">
+                <p class="account-number" id="mandiri-number">1230009876543</p>
+                <p class="account-name">a.n. Raka Pratama</p>
+                <button
+                  class="btn-copy"
+                  onclick="copyToClipboard('mandiri-number', this)"
+                >
+                  <i class="far fa-copy"></i>
+                  Salin Nomor
+                </button>
+              </div>
+            </div>
+            <div class="gift-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="gift-bank">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/BRI_2020.svg/2560px-BRI_2020.svg.png"
+                  alt="BRI"
+                  class="bank-logo"
+                />
+              </div>
+              <div class="gift-info">
+                <p class="account-number" id="bri-number">9876543210000</p>
+                <p class="account-name">a.n. Dinda Lestari</p>
+                <button
+                  class="btn-copy"
+                  onclick="copyToClipboard('bri-number', this)"
+                >
+                  <i class="far fa-copy"></i>
+                  Salin Nomor
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quote Section -->
+      <section class="quote" id="quote">
+        <div class="container">
+          <div class="quote-content" data-aos="fade-up">
+            <i class="fas fa-quote-left quote-icon"></i>
+            <p class="quote-text">
+              "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan
+              untukmu istri-istri dari jenismu sendiri, supaya kamu cenderung
+              dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa
+              kasih dan sayang."
+            </p>
+            <p class="quote-source">QS. Ar-Rum: 21</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <h3 class="footer-names">Jundi & Dinda</h3>
+            <p class="footer-thanks">Terima kasih atas doa dan restunya</p>
+            <div class="footer-social">
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>Made with <i class="fas fa-heart"></i> by Raka & Dinda</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
